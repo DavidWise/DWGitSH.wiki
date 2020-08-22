@@ -1,5 +1,8 @@
 Welcome to the DWGitSH wiki!
 
+## General
+- [Setup](Installation-and-Setup)
 
-Commands
+
+## Commands
 - [Get-GitChangeDirectory](Get-GitChangeDirectory)
